@@ -53,6 +53,8 @@ Enter the no. of times Green LED blinks in 1min(Meter Counter):
 
 ## Result
 
+To measure energy using Single Phase Energy Meter
+
 
 
 
